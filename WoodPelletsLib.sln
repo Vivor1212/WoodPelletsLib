@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WoodPelletsLib", "WoodPelletsLib.csproj", "{44A45D07-F6AC-4DED-A292-523E3AF7A8C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WoodPelletTests", "..\WoodPelletTests\WoodPelletTests.csproj", "{D95ED882-B343-436A-88A7-8793AEDF9585}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WoodPelletController", "..\WoodPelletController\WoodPelletController.csproj", "{7C94F298-48E8-413E-ABA8-938185F962CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{44A45D07-F6AC-4DED-A292-523E3AF7A8C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44A45D07-F6AC-4DED-A292-523E3AF7A8C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44A45D07-F6AC-4DED-A292-523E3AF7A8C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44A45D07-F6AC-4DED-A292-523E3AF7A8C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D95ED882-B343-436A-88A7-8793AEDF9585}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D95ED882-B343-436A-88A7-8793AEDF9585}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D95ED882-B343-436A-88A7-8793AEDF9585}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D95ED882-B343-436A-88A7-8793AEDF9585}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C94F298-48E8-413E-ABA8-938185F962CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C94F298-48E8-413E-ABA8-938185F962CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C94F298-48E8-413E-ABA8-938185F962CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C94F298-48E8-413E-ABA8-938185F962CC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
